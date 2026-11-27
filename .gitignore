@@ -52,3 +52,6 @@ coverage/
 debug-*.js
 
 CLAUDE.md
+
+# Obsidian plugin settings (holds the Local REST API key)
+packages/obsidian-plugin/data.json
